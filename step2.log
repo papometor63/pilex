@@ -1,0 +1,40 @@
+  • electron-builder  version=25.1.8
+  • loaded configuration  file=package.json ("build" field)
+  • executing @electron/rebuild  electronVersion=33.3.2 arch=x64 buildFromSource=false appDir=./
+  • installing native dependencies  arch=x64
+  • preparing       moduleName=sqlite3 arch=x64
+  • finished        moduleName=sqlite3 arch=x64
+  • completed installing native dependencies
+lerna notice cli v7.4.2
+lerna notice filter including "@nuclear/scanner"
+lerna info filter [ '@nuclear/scanner' ]
+
+> @nuclear/scanner:build
+
+(node:30296) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+> @nuclear/scanner@0.6.48 build
+> cargo-cp-artifact -nc index.node -- cargo build --message-format=json-render-diagnostics
+(node:26828) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+'cargo' is not recognized as an internal or external command,
+operable program or batch file.
+Did not copy "cdylib:scanner"
+npm error Lifecycle script `build` failed with error:
+npm error code 1
+npm error path C:\Users\kollo\music-player\packages\scanner
+npm error workspace @nuclear/scanner@0.6.48
+npm error location C:\Users\kollo\music-player\packages\scanner
+npm error command failed
+npm error command C:\WINDOWS\system32\cmd.exe /d /s /c cargo-cp-artifact -nc index.node -- cargo build --message-format=json-render-diagnostics
+
+ 
+
+ >  Lerna (powered by Nx)   Running target build for project @nuclear/scanner failed
+
+   Failed tasks:
+   
+   - @nuclear/scanner:build
+   
+   Hint: run the command with --verbose for more details.
+

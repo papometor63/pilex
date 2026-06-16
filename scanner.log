@@ -1,0 +1,300 @@
+lerna notice cli v7.4.2
+lerna notice filter including "@nuclear/scanner"
+lerna info filter [ '@nuclear/scanner' ]
+
+> @nuclear/scanner:build
+
+(node:26620) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+> @nuclear/scanner@0.6.48 build
+> cargo-cp-artifact -nc index.node -- cargo build --message-format=json-render-diagnostics
+(node:17804) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded autocfg v1.1.0
+  Downloaded semver-parser v0.7.0
+  Downloaded metaflac v0.2.5
+  Downloaded adler v1.0.2
+  Downloaded hex v0.4.3
+  Downloaded termtree v0.4.1
+  Downloaded syn-mid v0.5.3
+  Downloaded thiserror-impl v1.0.50
+  Downloaded symphonia-codec-pcm v0.5.3
+  Downloaded derive_builder_macro v0.12.0
+  Downloaded darling_macro v0.14.4
+  Downloaded scopeguard v1.2.0
+  Downloaded cfg-if v1.0.0
+  Downloaded symphonia-codec-adpcm v0.5.3
+  Downloaded thiserror v1.0.50
+  Downloaded weezl v0.1.7
+  Downloaded zune-inflate v0.2.54
+  Downloaded uuid v1.3.4
+  Downloaded crossbeam-utils v0.8.16
+  Downloaded symphonia-format-isomp4 v0.5.3
+  Downloaded symphonia-bundle-mp3 v0.5.3
+  Downloaded miniz_oxide v0.7.1
+  Downloaded symphonia-core v0.5.3
+  Downloaded itertools v0.10.5
+  Downloaded rand v0.8.5
+  Downloaded syn v1.0.109
+  Downloaded rayon v1.8.0
+  Downloaded syn v2.0.39
+  Downloaded aho-corasick v1.1.2
+  Downloaded exr v1.71.0
+  Downloaded regex v1.10.2
+  Downloaded neon v0.10.1
+  Downloaded image v0.24.7
+  Downloaded id3 v1.7.0
+  Downloaded qoi v0.4.1
+  Downloaded regex-syntax v0.8.2
+  Downloaded png v0.17.10
+  Downloaded memchr v2.6.4
+  Downloaded flume v0.11.0
+  Downloaded flate2 v1.0.26
+  Downloaded darling_core v0.14.4
+  Downloaded rayon-core v1.12.0
+  Downloaded num-traits v0.2.17
+  Downloaded half v2.2.1
+  Downloaded getrandom v0.2.10
+  Downloaded derive_builder_core v0.12.0
+  Downloaded crossbeam-epoch v0.9.15
+  Downloaded crc32fast v1.3.2
+  Downloaded cc v1.0.83
+  Downloaded mp4ameta v0.11.0
+  Downloaded regex-automata v0.4.3
+  Downloaded bitflags v2.3.2
+  Downloaded gif v0.12.0
+  Downloaded symphonia-codec-vorbis v0.5.3
+  Downloaded spin v0.9.8
+  Downloaded semver v0.9.0
+  Downloaded jpeg-decoder v0.3.0
+  Downloaded proc-macro2 v1.0.69
+  Downloaded mockall_derive v0.11.4
+  Downloaded log v0.4.20
+  Downloaded jobserver v0.1.27
+  Downloaded glob v0.3.1
+  Downloaded fdeflate v0.3.1
+  Downloaded difflib v0.4.0
+  Downloaded bytemuck v1.14.0
+  Downloaded symphonia-format-ogg v0.5.3
+  Downloaded rand_core v0.6.4
+  Downloaded predicates v2.1.5
+  Downloaded num-integer v0.1.45
+  Downloaded either v1.9.0
+  Downloaded derive_builder v0.12.0
+  Downloaded darling v0.14.4
+  Downloaded crossbeam-deque v0.8.3
+  Downloaded byteorder v1.4.3
+  Downloaded arrayvec v0.7.4
+  Downloaded unicode-ident v1.0.9
+  Downloaded symphonia-bundle-flac v0.5.3
+  Downloaded smallvec v1.10.0
+  Downloaded quote v1.0.33
+  Downloaded winapi v0.3.9
+  Downloaded ppv-lite86 v0.2.17
+  Downloaded num-rational v0.4.1
+  Downloaded neon-runtime v0.10.1
+  Downloaded lock_api v0.4.11
+  Downloaded libloading v0.6.7
+  Downloaded ident_case v1.0.1
+  Downloaded bitflags v1.3.2
+  Downloaded symphonia-metadata v0.5.3
+  Downloaded symphonia-codec-aac v0.5.3
+  Downloaded strsim v0.10.0
+  Downloaded tiff v0.9.0
+  Downloaded predicates-tree v1.0.9
+  Downloaded neon-macros v0.10.1
+  Downloaded encoding_rs v0.8.33
+  Downloaded mp4ameta_proc v0.6.0
+  Downloaded mp3-duration v0.1.10
+  Downloaded mockall v0.11.4
+  Downloaded lebe v0.5.2
+  Downloaded lazy_static v1.4.0
+  Downloaded fragile v2.0.0
+  Downloaded fnv v1.0.7
+  Downloaded symphonia-format-wav v0.5.3
+  Downloaded symphonia-format-mkv v0.5.3
+  Downloaded symphonia v0.5.3
+  Downloaded simd-adler32 v0.3.7
+  Downloaded rand_chacha v0.3.1
+  Downloaded predicates-core v1.0.6
+  Downloaded md5 v0.7.0
+  Downloaded webp v0.2.6
+  Downloaded float-cmp v0.9.0
+  Downloaded downcast v0.11.0
+  Downloaded normalize-line-endings v0.3.0
+  Downloaded neon-build v0.10.1
+  Downloaded memoffset v0.9.0
+  Downloaded symphonia-utils-xiph v0.5.3
+  Downloaded color_quant v1.1.0
+  Downloaded bit_field v0.10.2
+  Downloaded libwebp-sys v0.9.4
+   Compiling cfg-if v1.0.0
+   Compiling autocfg v1.1.0
+   Compiling proc-macro2 v1.0.69
+   Compiling unicode-ident v1.0.9
+   Compiling bytemuck v1.14.0
+   Compiling bitflags v1.3.2
+   Compiling lazy_static v1.4.0
+   Compiling log v0.4.20
+   Compiling arrayvec v0.7.4
+   Compiling syn v1.0.109
+   Compiling scopeguard v1.2.0
+   Compiling crossbeam-utils v0.8.16
+   Compiling encoding_rs v0.8.33
+   Compiling simd-adler32 v0.3.7
+   Compiling adler v1.0.2
+   Compiling crc32fast v1.3.2
+   Compiling rayon-core v1.12.0
+   Compiling symphonia-core v0.5.3
+   Compiling either v1.9.0
+   Compiling miniz_oxide v0.7.1
+   Compiling fnv v1.0.7
+   Compiling jobserver v0.1.27
+   Compiling ident_case v1.0.1
+   Compiling memoffset v0.9.0
+   Compiling crossbeam-epoch v0.9.15
+   Compiling num-traits v0.2.17
+   Compiling lock_api v0.4.11
+   Compiling strsim v0.10.0
+   Compiling cc v1.0.83
+   Compiling glob v0.3.1
+   Compiling winapi v0.3.9
+   Compiling neon-build v0.10.1
+   Compiling memchr v2.6.4
+   Compiling flate2 v1.0.26
+   Compiling quote v1.0.33
+   Compiling symphonia-metadata v0.5.3
+   Compiling aho-corasick v1.1.2
+   Compiling num-integer v0.1.45
+   Compiling getrandom v0.2.10
+   Compiling regex-syntax v0.8.2
+   Compiling crossbeam-deque v0.8.3
+   Compiling symphonia-utils-xiph v0.5.3
+   Compiling smallvec v1.10.0
+   Compiling rand_core v0.6.4
+   Compiling syn v2.0.39
+   Compiling spin v0.9.8
+   Compiling num-rational v0.4.1
+   Compiling predicates-core v1.0.6
+   Compiling weezl v0.1.7
+   Compiling byteorder v1.4.3
+   Compiling libwebp-sys v0.9.4
+   Compiling rayon v1.8.0
+   Compiling ppv-lite86 v0.2.17
+   Compiling thiserror v1.0.50
+   Compiling rand_chacha v0.3.1
+   Compiling libloading v0.6.7
+   Compiling flume v0.11.0
+   Compiling float-cmp v0.9.0
+   Compiling neon v0.10.1
+   Compiling itertools v0.10.5
+   Compiling zune-inflate v0.2.54
+   Compiling fdeflate v0.3.1
+   Compiling termtree v0.4.1
+   Compiling regex-automata v0.4.3
+   Compiling lebe v0.5.2
+   Compiling half v2.2.1
+   Compiling difflib v0.4.0
+   Compiling color_quant v1.1.0
+   Compiling normalize-line-endings v0.3.0
+   Compiling semver-parser v0.7.0
+   Compiling bit_field v0.10.2
+   Compiling gif v0.12.0
+   Compiling exr v1.71.0
+   Compiling darling_core v0.14.4
+   Compiling syn-mid v0.5.3
+   Compiling jpeg-decoder v0.3.0
+   Compiling semver v0.9.0
+   Compiling png v0.17.10
+   Compiling predicates-tree v1.0.9
+   Compiling thiserror-impl v1.0.50
+   Compiling neon-runtime v0.10.1
+   Compiling rand v0.8.5
+   Compiling symphonia-codec-vorbis v0.5.3
+   Compiling regex v1.10.2
+   Compiling tiff v0.9.0
+   Compiling predicates v2.1.5
+   Compiling symphonia-format-ogg v0.5.3
+   Compiling symphonia-format-mkv v0.5.3
+   Compiling symphonia-format-isomp4 v0.5.3
+   Compiling neon-macros v0.10.1
+   Compiling mockall_derive v0.11.4
+   Compiling darling_macro v0.14.4
+   Compiling symphonia-bundle-flac v0.5.3
+   Compiling symphonia-bundle-mp3 v0.5.3
+   Compiling symphonia-format-wav v0.5.3
+   Compiling darling v0.14.4
+   Compiling symphonia-codec-aac v0.5.3
+   Compiling symphonia-codec-pcm v0.5.3
+   Compiling symphonia-codec-adpcm v0.5.3
+   Compiling derive_builder_core v0.12.0
+   Compiling qoi v0.4.1
+   Compiling fragile v2.0.0
+   Compiling bitflags v2.3.2
+   Compiling hex v0.4.3
+   Compiling mp4ameta_proc v0.6.0
+   Compiling downcast v0.11.0
+   Compiling metaflac v0.2.5
+   Compiling id3 v1.7.0
+   Compiling symphonia v0.5.3
+   Compiling mp3-duration v0.1.10
+   Compiling mp4ameta v0.11.0
+   Compiling uuid v1.3.4
+   Compiling md5 v0.7.0
+   Compiling derive_builder_macro v0.12.0
+   Compiling derive_builder v0.12.0
+   Compiling mockall v0.11.4
+   Compiling webp v0.2.6
+   Compiling image v0.24.7
+   Compiling scanner v0.1.0 (C:\Users\kollo\music-player\packages\scanner)
+warning: unnecessary parentheses around closure body
+   --> packages\scanner\src\metadata.rs:206:46
+    |
+206 |         metadata.duration = duration.map(|d| ((d as u32) * time_base.numer / time_base.denom));
+    |                                              ^                                              ^
+    |
+    = note: `#[warn(unused_parens)]` (part of `#[warn(unused)]`) on by default
+help: remove these parentheses
+    |
+206 -         metadata.duration = duration.map(|d| ((d as u32) * time_base.numer / time_base.denom));
+206 +         metadata.duration = duration.map(|d| (d as u32) * time_base.numer / time_base.denom );
+    |
+warning: unused import: `MetadataError`
+ --> packages\scanner\src\scanner.rs:7:20
+  |
+7 | use crate::error::{MetadataError, ScannerError};
+  |                    ^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+warning: unused imports: `AudioMetadata` and `self`
+  --> packages\scanner\src\scanner.rs:10:5
+   |
+10 |     self, AudioMetadata, FlacMetadataExtractor, MetadataExtractor, Mp3MetadataExtractor,
+   |     ^^^^  ^^^^^^^^^^^^^
+warning: struct `ThumbnailError` is never constructed
+  --> packages\scanner\src\error.rs:49:12
+   |
+49 | pub struct ThumbnailError {
+   |            ^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+warning: function `set_optional_field_buffer` is never used
+  --> packages\scanner\src\js.rs:41:8
+   |
+41 | pub fn set_optional_field_buffer(
+   |        ^^^^^^^^^^^^^^^^^^^^^^^^^
+warning: trait `TagReader` is never used
+  --> packages\scanner\src\scanner.rs:14:11
+   |
+14 | pub trait TagReader {
+   |           ^^^^^^^^^
+warning: `scanner` (lib) generated 6 warnings (run `cargo fix --lib -p scanner` to apply 3 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 33.06s
+
+ 
+
+ >  Lerna (powered by Nx)   Successfully ran target build for project @nuclear/scanner
+
+
